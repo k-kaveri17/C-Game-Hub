@@ -1,0 +1,6 @@
+{
+  "name": "C GAME HUB",
+  "description": "Choose Your Game, Challenge Your Mind! An interactive gaming website featuring Tic-Tac-Toe, Hangman, and persistent high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
